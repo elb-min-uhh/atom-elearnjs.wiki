@@ -1,0 +1,44 @@
+## Useful hints
+
+### Usage of backslashes `\`
+
+Wherever you want to use the char `\` in a markdown file you need to escape it.
+This means writing `\\` will display only one `\`. As the atom syntax
+highlighting implies it will otherwise be interpreted as escape for the
+following character. Escaping means that you deactivate a characters
+funcitonality. This might be used for \_ as a char (as `\_`) to not activate its
+italic style function.
+
+If you want to use __MathJax__ for example and use functions like `\frac{1}{2}`,
+you need to write `\\frac{1}{2}` in the markdown file.
+
+### Add custom style (.css)
+
+To add your own stylesheet you can use the `Custom` key described in the
+_Meta Information_ section. This will be pasted into the HTML file and also be
+added before rendering a PDF file.
+
+You can also use the _CSS Stylesheet_ setting, described earlier, to
+use a specific file in every _.pdf_ file.
+
+If you want to overwrite specific styles you should check on
+https://github.com/elb-min-uhh/atom-elearnjs/tree/master/assets/elearnjs/assets/css
+for the styles used in the HTML file (which is also used for the PDF export)
+and additionally on
+https://github.com/elb-min-uhh/atom-elearnjs/tree/master/assets/elearnjs/pdfAssets/css
+for the overwriting styles only used for PDF exports.
+
+
+### Section with custom name
+
+If you use the automatically generated sections feature but want to rename
+a specific section, you can do so by writing it as follows
+
+    |||My Custom Section Name|||
+    ## My Normal Section name <!--no-section-->
+
+This way you deactivate the headings automatic section generation and add your
+own.
+
+__Notice:__ You should check your section depth settings to select the correct
+section level in your custom section.
