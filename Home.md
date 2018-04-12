@@ -7,5 +7,5 @@ Also check out the repository's _README_.
 * [elearn.js](elearn.js)
 * [Settings](Settings)
 * [Syntax Extensions](Syntax-Extensions)
-* [Useful hints](useful_hints)
-* [Examples](examples)
+* [Useful hints](Useful-Hints)
+* [Examples](Examples)
