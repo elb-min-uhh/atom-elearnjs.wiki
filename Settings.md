@@ -30,6 +30,20 @@ The settings are further described here.
     * To change your stored defaults you have to activate this option again
     * You can also toggle this option via the _Package Menu - elearn.js -
         Always display export options_
+* __Method to detect extensions__:
+    * On export you will be asked which extensions you want to include
+    * This method will be used to determine the selected values on prompt
+        you can always change them before exporting, but it might save you time
+        to select the method which works best for you
+    * So you can use the extensions easily there is a mode _Automatic_
+        which scans the output and looks for extension specific items
+    * If you do not want this there are other options:
+        * _Automatic detection_: scans for extension specific elements and
+            activates only those extensions (recommended)
+        * _Last values_: will work like other export options. It will always
+            select the values you activated on your last export
+        * _Always on_: activates all extensions always
+        * _Always off_: deactivates all extensions always
 * __Start a new section at headings__:
     * This will automatically detect headings
     * Only markdown style headings with hashes (#),
