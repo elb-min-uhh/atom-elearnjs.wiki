@@ -12,6 +12,41 @@ italic style function.
 If you want to use __MathJax__ for example and use functions like `\frac{1}{2}`,
 you need to write `\\frac{1}{2}` in the markdown file.
 
+### Prevent markdown conversion - Unwanted Behavior
+
+Here methods are described to prevent markdown conversion in specific
+situations.
+
+Do not be irritated if the _fixes_ will display on GitHub in a different way.
+Markdown converters tend to have diffent outputs. This fixes are specifically
+for the _atom-elearnjs_ using _showdown.js_ for conversion.
+
+#### Unwanted Links
+
+    This is a text example containing a link to www.google.com.
+
+> This is a text example containing a link to www.google.com.
+
+If you do not want the link, you can simply wrap it in a `<span>` like this:
+
+    This is a text example containing a link to <span>www.google.com</span>.
+
+> This is a text example containing a link to <span>www.google.com</span>.
+
+#### Unwanted emphasizing
+
+    A word __with__ underscores.
+
+> A word __with__ underscores.
+
+If you do not want the `with` to be bold, you can escape the underscores:
+
+    A word \_\_with\_\_ underscores.
+
+> A word \_\_with\_\_ underscores.
+
+This will also help for words with a line through like ~~this~~ (`~~this~~`).
+
 ### Add custom style (.css)
 
 To add your own stylesheet you can use the `Custom` key described in the
