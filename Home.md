@@ -6,6 +6,6 @@ Also check out the repository's _README_.
 ## Usage and Explanations
 * [elearn.js](elearn.js)
 * [Settings](Settings)
-* [Syntax Extensions](Syntax-Extensions)
+* [Syntax Extensions (Meta-Information, Customization)](Syntax-Extensions)
 * [Useful hints](Useful-Hints)
 * [Examples](Examples)
