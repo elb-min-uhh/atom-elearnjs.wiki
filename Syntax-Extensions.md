@@ -57,6 +57,28 @@ itself you can add a comment like this
     ## Content Overview <!--hide-in-overview-->
     |||Content Overview||| <!--hide-in-overview-->
 
+#### Section Description
+
+With v0.3.0 _atom-elearnjs_ supports the description feature of _elearn.js_.
+This means that it is possible to add a `desc` attribute to the `<section>` to
+write a short description, which is displayed in the content overview (for the
+_kachel_ style only).
+
+To do so you can simply add a comment to the heading or section like before:
+
+    ## My section <!--desc This section is very important-->
+    |||My section|| <!--desc This section is very important-->
+
+It is necessary to write `<!--desc ` including the trailing space. You can
+close it without an additional space there.
+
+You can only write this descriptions in __one line__. Line breaks are not
+supported. If you want a displayed line break in the description you can write
+`<br />` to do so. Also it is allowed to use markdown syntax.
+Example:
+
+    ## My section <!--desc Has a _description_ with <br /> line breaks.-->
+
 ### Meta Information
 
 The following block has to be added to the markdown file (preferably at the top)
