@@ -67,7 +67,7 @@ _kachel_ style only).
 To do so you can simply add a comment to the heading or section like before:
 
     ## My section <!--desc This section is very important-->
-    |||My section|| <!--desc This section is very important-->
+    |||My section||| <!--desc This section is very important-->
 
 It is necessary to write `<!--desc ` including the trailing space. You can
 close it without an additional space there.
