@@ -61,16 +61,15 @@ The settings are further described here.
     * For further information about sections read the _sections_ part in
         _Additions to Markdown Syntax_
 
-### HTML
+### Section Levels
 
-* __Section Order__:
-    * The following options are used for elearn.js section levels
-    * There are three levels: _Section_, _Subsection_, _Subsubsection_
-    * This sections are only displayed differently in content overviews
-    * _Create section levels_: Activates or deactivates levelling of sections
-    * _Subsection_: The highest heading level to be interpreted as _subsection_
-    * _Subsubsection_: The highest heading level to be interpreted as
-        _subsubsection_
+* These options are used for elearn.js section levels
+* There are three levels: _Section_, _Subsection_, _Subsubsection_
+* This sections are only displayed differently in content overviews
+* __Create section levels__: Activates or deactivates levelling of sections
+* __Subsection__: The highest heading level to be interpreted as _subsection_
+* __Subsubsection__: The highest heading level to be interpreted as
+_subsubsection_
 
 ### PDF
 
