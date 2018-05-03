@@ -1,5 +1,13 @@
 ## Useful hints
 
+### Markdown Preview
+
+There is no live preview included in this package yet. It is recommended to
+use [Markdown Preview Plus (MPP)](https://atom.io/packages/markdown-preview-plus)
+for now.
+MPP does not support _atom-elearnjs_ specific syntax extensions but it is
+useful to get a basic preview of the code in real-time.
+
 ### Usage of backslashes `\`
 
 Wherever you want to use the char `\` in a markdown file you need to escape it.
@@ -12,13 +20,22 @@ italic style function.
 If you want to use __MathJax__ for example and use functions like `\frac{1}{2}`,
 you need to write `\\frac{1}{2}` in the markdown file.
 
+### Usage of &lt; (lower than) and &gt; (greater than)
+
+Due to the conversion to a HTML file you should always write &lt; and &gt;
+as their HTML escaped versions. Otherwise it might be converted into incorrect
+HTML.
+To do so write `&lt;` for &lt; and `&gt;` for &gt;. Atom will automatically
+highlight the code. There might be more HTML specific escapes. If you encounter
+a problem with specific symbols, try to lookup possible escapes.
+
 ### Prevent markdown conversion - Unwanted Behavior
 
 Here methods are described to prevent markdown conversion in specific
 situations.
 
 Do not be irritated if the _fixes_ will display on GitHub in a different way.
-Markdown converters tend to have diffent outputs. This fixes are specifically
+Markdown converters tend to have different outputs. This fixes are specifically
 for the _atom-elearnjs_ using _showdown.js_ for conversion.
 
 #### Unwanted Links

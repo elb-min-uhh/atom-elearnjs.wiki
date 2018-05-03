@@ -15,7 +15,7 @@ The settings are further described here.
 
 * __Keep export locations after exit__:
     * On export your selection export location will be stored and reused.
-        This way you are not prompted everytime you want to export your file
+        This way you are not prompted every time you want to export your file
     * Check this option to keep this stored location even after closing atom
     * You can only overwrite your export location by using
         _elearn.js - Save as..._
@@ -67,7 +67,7 @@ The settings are further described here.
     * The following options are used for elearn.js section levels
     * There are three levels: _Section_, _Subsection_, _Subsubsection_
     * This sections are only displayed differently in content overviews
-    * _Create section levels_: Activates or deactivates leveling of sections
+    * _Create section levels_: Activates or deactivates levelling of sections
     * _Subsection_: The highest heading level to be interpreted as _subsection_
     * _Subsubsection_: The highest heading level to be interpreted as
         _subsubsection_
