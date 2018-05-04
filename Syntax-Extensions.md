@@ -46,14 +46,17 @@ visible.
 Elearn.js has support for an automatically created content overview based on
 sections. You can insert this overview by adding the following block
 
-    <!-- Addition class="kachel" changes the style -->
-    <!-- Addition class="hide-read" do not show checkmarks on read sections -->
     <div id="content-overview" class="kachel">
         <!-- Keep this empty. This will be automatically generated. -->
     </div>
 
+This will create a basic list overview. If you want to use a "block" theme, you
+can add `class="kachel"` to the `<div>` (`<div id="content-overview" class="kachel">`).
+With this theme checkmarks will be displayed for all sections visited already. 
+You can add `hide-read` to the class to deactivate these checkmarks
+(`<div id="content-overview" class="kachel hide-read">`).
 If you want to hide sections in this overview e.g. the content overview section
-itself you can add a comment like this
+itself you can add a comment `<!--hide-in-overview-->` like this
 
     ## Content Overview <!--hide-in-overview-->
     |||Content Overview||| <!--hide-in-overview-->
