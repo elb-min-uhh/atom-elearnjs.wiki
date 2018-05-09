@@ -10,11 +10,15 @@ useful to get a basic preview of the code in real-time.
 
 ### Usage of backslashes `\`
 
-Wherever you want to use the char `\` in a markdown file you need to escape it.
-This means writing `\\` will display only one `\`. As the atom syntax
+Wherever you want to use the char `\` in a markdown section you need to escape it.
+The only exception is the usage of `\` in blocks which are not processed by
+this package but copied as they are. These blocks can be HTML or code blocks
+for example.
+
+Otherwise this means writing `\\` will display only one `\`. As the atom syntax
 highlighting implies it will otherwise be interpreted as escape for the
 following character. Escaping means that you deactivate a characters
-funcitonality. This might be used for \_ as a char (as `\_`) to not activate its
+functionality. This might be used for \_ as a char (as `\_`) to not activate its
 italic style function.
 
 If you want to use __MathJax__ for example and use functions like `\frac{1}{2}`,
