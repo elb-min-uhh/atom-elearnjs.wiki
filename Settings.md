@@ -32,8 +32,8 @@ The settings are further described here.
         Always display export options_
 * __Method to detect extensions__:
     * On export you will be asked which extensions you want to include
-    * This method will be used to determine the selected values on prompt
-        you can always change them before exporting, but it might save you time
+    * This method will be used to determine the selected values on prompt.
+        You can always change them before exporting, but it might save you time
         to select the method which works best for you
     * So you can use the extensions easily there is a mode _Automatic_
         which scans the output and looks for extension specific items
