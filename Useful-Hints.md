@@ -33,6 +33,34 @@ To do so write `&lt;` for &lt; and `&gt;` for &gt;. Atom will automatically
 highlight the code. There might be more HTML specific escapes. If you encounter
 a problem with specific symbols, try to lookup possible escapes.
 
+### Use Markdown in HTML Elements
+
+When you are inserting specific HTML elements but want to use Markdown in those,
+you can add a `markdown="1"` as attribute.
+
+    <div class="my-example-class" markdown="1">
+    This way you can insert _italic text_ or ![images](images.png).
+    </div>
+
+Due to Markdowns _indent_ syntax you cannot indent the code in this block.
+
+    <div class="my-example-class" markdown="1">
+        This will be a code block and _not_ a paragraph with text.
+    </div>
+
+Also using Markdown in nested elements will need a `markdown="1"`
+in each element.
+
+    <div class="my-example-class" markdown="1">
+    <div class="my-example-class-2" markdown="1">
+    This way you can insert _italic text_ or ![images](images.png).
+    </div>
+    </div>
+
+You can check the 
+[Showdown.js documentation](https://github.com/showdownjs/showdown/wiki/Showdown's-Markdown-syntax#handling-html-in-markdown-documents) 
+for further information.
+
 ### Prevent markdown conversion - Unwanted Behavior
 
 Here methods are described to prevent markdown conversion in specific
