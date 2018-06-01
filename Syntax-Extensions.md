@@ -131,12 +131,15 @@ the block will not be converted to anything else by other converters you can
 also use the alternative syntax:
 
     <!--meta
-      Title: elearn.js Template
-      Author: ...
+    Title: elearn.js Template
+    Author: ...
     -->
 
 This way you are save to use this even when working with other converters. But
 you cannot use `-->` in the block and atom will not highlight the syntax.
+
+It is recommended to not indent the attribute keys (e.g. "Title") in the meta
+block. This might lead to unwanted behavior, although it should be supported.
 
 All fields are optional as well as the block itself.
 
@@ -147,10 +150,13 @@ In the HTML version's menu of an elearn.js document is an imprint. To add your
 imprint information you have to add the following block to the markdown code.
 
     <!--imprint
-      YOUR CODE HERE
+    YOUR CODE HERE
     -->
 
-Within this block either markdown or html is allowed.
+Within this block either markdown or html is allowed. Up to version 0.3.2 
+you may not indent the imprint code because indented code will be
+converted to a code block. Following versions support one indention up
+to four spaces.
 
 This block is optional but it is recommended to insert this block at the top of
 your markdown file. This block should not be converted in other markdown
