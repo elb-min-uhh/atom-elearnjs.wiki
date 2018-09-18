@@ -85,18 +85,31 @@ _subsubsection_
     * The page is calculated as html in the background and then rendered to pdf
     * Adds a wait time to make sure all the scripts are done
     * The value is in seconds
-* __Custom header/footer text__:
-    * Each can be set to html based on https://github.com/marcbachmann/node-html-pdf#footers-and-headers
-    * Make sure to only use `id="pageHeader"` in the header field and
-        `id="pageFooter"` in the footer field
-    * Both will be added without any changes to the HTML before rendering
+* __Custom header/footer text__: 
+    * Each can be set to html based on `headerTemplate` and `footerTemplate` as described in https://pptr.dev/#?product=Puppeteer&version=v1.8.0&show=api-pagepdfoptions
     * You can change the style by adding a `style` attribute
-    * You can add special footers (e.g. `id="pageFooter-first"`) by just writing
-        all elements one after another
+    * Example below
 * __Header/Footer height__:
     * Changes internal settings of header and footer height
-    * Check https://github.com/marcbachmann/node-html-pdf#options for more
-        information on supported values
+    * You can use strings like `1.7cm` or `12px` with units `px, mm, cm, in`
+    * Do not use any spaces
 * __CSS Stylesheet__:
     * You can insert an absolute path to add an additional CSS file
     * This file can overwrite elearn.js specific styles for the PDF Output
+* __Custom Chrome Path__:
+    * Since `markdown-elearnjs` version 1.4.0 `Puppeteer` is used for PDF conversion. Puppeteer uses a bundled Chromium internally
+    * You can insert an absolute path to the chrome executable you want to use
+    * This can be used if the bundled chrome does not work for some reason (e.g. on ARM architectures)
+    * Only use if you know what you're doing
+
+#### Examples
+
+##### Custom header/footer text
+
+```html
+<div style="text-align: right; padding: 7mm; 10mm">
+  <span class="date"></span> - <span class="pageNumber"></span>
+</div>
+```
+
+This will create headers or footers like `9/18/2018 - 7`.
