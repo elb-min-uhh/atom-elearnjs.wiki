@@ -96,6 +96,9 @@ _subsubsection_
 * __CSS Stylesheet__:
     * You can insert an absolute path to add an additional CSS file
     * This file can overwrite elearn.js specific styles for the PDF Output
+* __Keep Chrome Running__:
+    * The Chrome process used for PDF conversion will not terminate after every conversion if this option is checked
+    * This will increase the conversion speed but also the memory usage of atom slightly
 * __Custom Chrome Path__:
     * Since `markdown-elearnjs` version 1.4.0 `Puppeteer` is used for PDF conversion. Puppeteer uses a bundled Chromium internally
     * You can insert an absolute path to the chrome executable you want to use
